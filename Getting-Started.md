@@ -70,3 +70,83 @@ The other essential field is `first_layer`. It will start off like this:
     "selector": {
 ```
 The `scale_index` field refers to the index in `layer_scales` that is used for sampling. A value of -1 will use per-block sampling and logic, a value of 0 will use the first item in the list (in this case 360), 1 for the second, etc. What this means in practice is that random logic for determining biomes will be done per-block for a value of -1, and in cells of the specified scale for positive values.
+
+Then there's the `selector` field. Going through what every selector and item in the tree does is out of the scope of this guide, but the general idea will be explained. The tree always starts with a `selector` as this is a means of initially picking between multiple biomes in some way. A selector then may contain other selectors, individual surfaced biomes, or even a key to a "subtree" that chooses biomes based on a different cell scale.
+
+The best example for seeing this would be to check out the `end` selection tree, which combines multiple selectors to change what biomes appear based on distance from the end island and using more than one sample scale. Here it is in full:
+
+```
+{
+  "first_layer": {
+    "scale_index": -1,
+    "selector": {
+      "type": "cellworld:function_value",
+      "density_function": {
+        "type": "cellworld:dist_to_xz_coord"
+      },
+      "else": {
+        "cell_selector": {
+          "type": "cellworld:function_value",
+          "density_function": {
+            "type": "minecraft:flat_cache",
+            "argument": {
+              "type": "minecraft:end_islands"
+            }
+          },
+          "else": {
+            "subtree": {
+              "key": "land_biomes",
+              "layer_index": 0
+            }
+          },
+          "entries": [
+            {
+              "cell": "cellworld:small_end_islands",
+              "parameter_value": -0.3
+            }
+          ]
+        }
+      },
+      "entries": [
+        {
+          "cell": "cellworld:the_end",
+          "parameter_value": 850.0
+        }
+      ]
+    }
+  },
+  "layer_scales": [
+    360,
+    180,
+    90,
+    45,
+    22,
+    11
+  ],
+  "layers": {
+    "land_biomes": {
+      "element": {
+        "cell_selector": {
+          "type": "cellworld:function_value",
+          "density_function": {
+            "type": "cellworld:dist_to_xz_coord"
+          },
+          "else": {
+            "cell_selector": {
+              "type": "cellworld:random",
+              "holder_set": "#cellworld:outer_end"
+            }
+          },
+          "entries": [
+            {
+              "cell": "cellworld:end_highlands",
+              "parameter_value": 1500.0
+            }
+          ]
+        }
+      },
+      "scale_index": 0
+    }
+  }
+}
+```
