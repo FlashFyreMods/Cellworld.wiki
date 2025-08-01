@@ -38,7 +38,7 @@ It should look like this:
   "values": [
     "cellworld:nether_wastes",
     "cellworld:soul_sand_valley",
-	"cellworld:warped_forest",
+    "cellworld:warped_forest",
     "cellworld:crimson_forest",
     "cellworld:basalt_deltas",
     "cellworld:gilded_depths"
