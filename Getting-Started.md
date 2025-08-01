@@ -18,6 +18,6 @@ The most important thing to note is that the mod is based around "Surfaced Biome
 
 # Adding biomes to the default configuration
 
-This is incredibly easy. 
+This is pretty straightforward. For starters, you'll need to create as many surfaced biome jsons as you want in `data\<namespace>\cellworld\surfaced_biome\`.
 
 # Making a custom configuration
