@@ -45,5 +45,6 @@ It should look like this:
   ]
 }
 ```
+Note: this should contain only your own biomes as this will not replace the existing values.
 
 # Making a custom configuration
