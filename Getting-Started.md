@@ -2,7 +2,7 @@
 ***
 Before doing anything, you'll need to know how to create a datapack - a handy guide is here: [Minecraft Wiki: Creating a datapack](https://minecraft.wiki/w/Tutorial:Creating_a_data_pack)
 
-The most important thing to note is that the mod is based around "Surfaced Biomes". This is a new data registry where entries solely consist of a biome coupled with a surface rule source. For example:
+The most important thing to note is that the mod is based around a new `surfaced_biome` data registry, where entries solely consist of a biome coupled with a surface rule source, like this:
 
 ```
 {
@@ -48,3 +48,23 @@ It should look like this:
 Note: this should contain only your own biomes as this will not replace the existing values.
 
 # Making a custom configuration
+This is a bit more complex, but allows for quite a few options for how to have biomes distributed in your world. You'll need to start by making a json file for another new data registry, the `cell_selection_tree`, in `data\cellworld\cellworld\cell_selection_tree\`. It is named as such because, not unlike the pre-1.18 vanilla biome system, biomes can be selected through one or more stages by the tree being progressed.
+
+Within a cell selection tree json, the first field to note is `layer_scales`, which contains a list of integers, each representing a voronoi cell layer with the specified scale, which should be from large to small. This can be considered as the "average size" of the cells.
+
+```
+"layer_scales": [
+    360,
+    180,
+    90,
+    45,
+    22,
+    11
+  ],
+```
+
+The other essential field is `first_layer`. It will start off like this:
+```"first_layer": {
+    "scale_index": 0,
+    "selector": {```
+The `scale_index` field refers to the index in `layer_scales` that is used for sampling. A value of -1 will use per-block sampling and logic, a value of 0 will use the first item in the list (in this case 360), etc.
