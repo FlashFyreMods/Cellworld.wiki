@@ -19,5 +19,3 @@ The most important thing to note is that the mod is based around "Surfaced Biome
 This is incredibly easy. 
 
 # Making a custom configuration
-***
-``
