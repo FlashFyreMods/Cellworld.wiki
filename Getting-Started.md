@@ -146,7 +146,7 @@ The best example for seeing this would be to check out the `end` selection tree,
           ]
         }
       },
-      "scale_index": 0
+      "scale_index": 0 //test
     }
   }
 }
