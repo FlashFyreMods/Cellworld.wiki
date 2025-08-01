@@ -64,7 +64,8 @@ Within a cell selection tree json, the first field to note is `layer_scales`, wh
 ```
 
 The other essential field is `first_layer`. It will start off like this:
-```"first_layer": {
+```
+"first_layer": {
     "scale_index": 0,
     "selector": {
 ```
