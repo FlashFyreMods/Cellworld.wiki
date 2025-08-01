@@ -12,7 +12,7 @@ The most important thing to note is that the mod is based around "Surfaced Biome
       "Name": "minecraft:end_stone"
     }
   }
-}```
+}`
 
 # Adding biomes to the default configuration
 
