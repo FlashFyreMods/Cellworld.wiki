@@ -20,4 +20,13 @@ The most important thing to note is that the mod is based around "Surfaced Biome
 
 This is pretty straightforward. For starters, you'll need to create as many surfaced biome jsons as you want in `data\<namespace>\cellworld\surfaced_biome\`.
 
+The default nether and end use "weighted" versions of surfaced biomes as their biomes are picked using a weighting system, where higher-weighted biomes are more likely to be picked. So, you will need to create additional json files in `data\<namespace>\cellworld\weighted_surfaced_biome\` with the following format:
+
+```
+{
+  "cell": "cellworld:end_highlands",
+  "weight": 100
+}
+```
+
 # Making a custom configuration
