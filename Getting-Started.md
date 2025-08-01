@@ -69,4 +69,4 @@ The other essential field is `first_layer`. It will start off like this:
     "scale_index": 0,
     "selector": {
 ```
-The `scale_index` field refers to the index in `layer_scales` that is used for sampling. A value of -1 will use per-block sampling and logic, a value of 0 will use the first item in the list (in this case 360), etc.
+The `scale_index` field refers to the index in `layer_scales` that is used for sampling. A value of -1 will use per-block sampling and logic, a value of 0 will use the first item in the list (in this case 360), 1 for the second, etc. What this means in practice is that random logic for determining biomes will be done per-block for a value of -1, and in cells of the specified scale for positive values.
