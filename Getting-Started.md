@@ -1,8 +1,8 @@
 
 ***
-Firstly, you'll need to know how to create a datapack - a handy guide is here: [Minecraft Wiki: Creating a datapack](https://minecraft.wiki/w/Tutorial:Creating_a_data_pack)
+Before doing anything, you'll need to know how to create a datapack - a handy guide is here: [Minecraft Wiki: Creating a datapack](https://minecraft.wiki/w/Tutorial:Creating_a_data_pack)
 
-The most important thing to note is that the mod is based around "Surfaced Biomes" - this is a new data registry, where entries solely consist of a biome coupled with a surface rule source. For example:
+The most important thing to note is that the mod is based around "Surfaced Biomes". This is a new data registry where entries solely consist of a biome coupled with a surface rule source. For example:
 
 ```
 {
