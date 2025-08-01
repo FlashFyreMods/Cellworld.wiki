@@ -66,5 +66,6 @@ Within a cell selection tree json, the first field to note is `layer_scales`, wh
 The other essential field is `first_layer`. It will start off like this:
 ```"first_layer": {
     "scale_index": 0,
-    "selector": {```
+    "selector": {
+```
 The `scale_index` field refers to the index in `layer_scales` that is used for sampling. A value of -1 will use per-block sampling and logic, a value of 0 will use the first item in the list (in this case 360), etc.
