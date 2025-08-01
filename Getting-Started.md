@@ -151,3 +151,9 @@ The best example for seeing this would be to check out the `end` selection tree,
   }
 }
 ```
+## Using the Selection Tree
+At the moment, a cell selection tree can be used in two places:
+1. Within a `cellworld:cellular` biome source
+2. Within a `cellworld:cell_selection_tree` surface rule source
+
+What this means is that the cell selection tree can be used within a `noise_settings` json to add cellular surface rules to a dimension, and can be used within a `world_preset` or `dimension` json (as the chunk `generator` within it takes a `biome_source`) to make cellular biomes generate in the world.
