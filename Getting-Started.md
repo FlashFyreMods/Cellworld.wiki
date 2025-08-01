@@ -6,7 +6,7 @@ The most important thing to note is that the mod is based around "Surfaced Biome
 
 ```
 {
-  "biome": "minecraft:end_midlands",
+  "biome": "minecraft:end_highlands",
   "surface_rules": {
     "type": "minecraft:block",
     "result_state": {
