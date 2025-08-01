@@ -48,6 +48,7 @@ It should look like this:
 Note: this should contain only your own biomes as this will not replace the existing values.
 
 # Making a custom configuration
+## Making a Selection Tree
 This is a bit more complex, but allows for quite a few options for how to have biomes distributed in your world. You'll need to start by making a json file for another new data registry, the `cell_selection_tree`, in `data\cellworld\cellworld\cell_selection_tree\`. It is named as such because, not unlike the pre-1.18 vanilla biome system, biomes can be selected through one or more stages by the tree being progressed.
 
 Within a cell selection tree json, the first field to note is `layer_scales`, which contains a list of integers, each representing a voronoi cell layer with the specified scale, which should be from large to small. This can be considered as the "average size" of the cells.
