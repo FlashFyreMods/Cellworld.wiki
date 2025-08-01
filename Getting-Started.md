@@ -28,5 +28,22 @@ The default nether and end use "weighted" versions of surfaced biomes as their b
   "weight": 100
 }
 ```
+It is NOT recommended to set a weight above 100 as this is the weight of the "main" biome of the nether and end (Nether Wastes and End Highlands respectively).
+
+Once you've got some weighted variants, you just need to add them to a particular tag. This tag json file should go in `data\<namespace>\tags\cellworld\weighted_surfaced_biome\`. The name of this tag is `nether` and `outer end`
+
+It should look like this:
+```
+{
+  "values": [
+    "cellworld:nether_wastes",
+    "cellworld:soul_sand_valley",
+	"cellworld:warped_forest",
+    "cellworld:crimson_forest",
+    "cellworld:basalt_deltas",
+    "cellworld:gilded_depths"
+  ]
+}
+```
 
 # Making a custom configuration
