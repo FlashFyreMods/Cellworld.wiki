@@ -1,1 +1,5 @@
 # Welcome to the Cellworld wiki!
+
+Cellworld is a library mod that adds data-driven biome and surface rule configurability to the nether and the end in a fully compatible manner - any number of mods or datapacks can add their biomes to the default configuration via data, and they will automatically start generating. This is achieved using [voronoi sampling](https://en.wikipedia.org/wiki/Voronoi_diagram)
+
+Additionally, it adds a couple of simple extra biomes 
